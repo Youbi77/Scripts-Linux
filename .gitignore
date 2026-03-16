@@ -1,0 +1,3 @@
+*.log
+backup_*.tar.gz
+config_privada.conf
